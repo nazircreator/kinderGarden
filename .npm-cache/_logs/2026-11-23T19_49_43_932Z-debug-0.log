@@ -1,0 +1,373 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@11.17.0
+2 info using node@v24.19.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/home/sasebro/Программирование/kinderGarden/.npmrc
+5 silly config load:file:/home/sasebro/.npmrc
+6 silly config load:file:/home/sasebro/.npm-global/etc/npmrc
+7 verbose title npm install puppeteer-core
+8 verbose argv "install" "--cache" "./.npm-cache" "--save-dev" "puppeteer-core"
+9 verbose logfile logs-max:10 dir:/home/sasebro/Программирование/kinderGarden/.npm-cache/_logs/2026-11-23T19_49_43_932Z-
+10 verbose logfile /home/sasebro/Программирование/kinderGarden/.npm-cache/_logs/2026-11-23T19_49_43_932Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+13 verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules
+14 silly idealTree buildDeps
+15 silly fetch manifest puppeteer-core@*
+16 silly packumentCache full:https://registry.npmjs.org/puppeteer-core cache-miss
+17 http fetch GET 200 https://registry.npmjs.org/puppeteer-core 144ms (cache revalidated)
+18 silly packumentCache full:https://registry.npmjs.org/puppeteer-core set size:1620895 disposed:false
+19 silly placeDep ROOT puppeteer-core@25.18.1 OK for: little-sprouts-garden@1.0.0 want: *
+20 silly fetch manifest ws@^8.22.1
+21 silly packumentCache full:https://registry.npmjs.org/ws cache-miss
+22 silly fetch manifest chromium-bidi@157.0.8090-0
+23 silly packumentCache full:https://registry.npmjs.org/chromium-bidi cache-miss
+24 silly fetch manifest devtools-protocol@0.0.1717327
+25 silly packumentCache full:https://registry.npmjs.org/devtools-protocol cache-miss
+26 silly fetch manifest @puppeteer/browsers@3.2.7
+27 silly packumentCache full:https://registry.npmjs.org/@puppeteer%2fbrowsers cache-miss
+28 silly fetch manifest typed-query-selector@^2.12.3
+29 silly packumentCache full:https://registry.npmjs.org/typed-query-selector cache-miss
+30 silly fetch manifest webdriver-bidi-protocol@1.0.2
+31 silly packumentCache full:https://registry.npmjs.org/webdriver-bidi-protocol cache-miss
+32 http fetch GET 200 https://registry.npmjs.org/ws 76ms (cache miss)
+33 silly packumentCache full:https://registry.npmjs.org/ws set size:undefined disposed:false
+34 http fetch GET 200 https://registry.npmjs.org/webdriver-bidi-protocol 95ms (cache miss)
+35 silly packumentCache full:https://registry.npmjs.org/webdriver-bidi-protocol set size:undefined disposed:false
+36 http fetch GET 200 https://registry.npmjs.org/@puppeteer%2fbrowsers 112ms (cache miss)
+37 silly packumentCache full:https://registry.npmjs.org/@puppeteer%2fbrowsers set size:undefined disposed:false
+38 http fetch GET 200 https://registry.npmjs.org/typed-query-selector 115ms (cache miss)
+39 silly packumentCache full:https://registry.npmjs.org/typed-query-selector set size:undefined disposed:false
+40 http fetch GET 200 https://registry.npmjs.org/chromium-bidi 171ms (cache miss)
+41 silly packumentCache full:https://registry.npmjs.org/chromium-bidi set size:undefined disposed:false
+42 http fetch GET 200 https://registry.npmjs.org/devtools-protocol 257ms (cache miss)
+43 silly packumentCache full:https://registry.npmjs.org/devtools-protocol set size:undefined disposed:false
+44 silly fetch manifest bufferutil@^4.0.1
+45 silly packumentCache full:https://registry.npmjs.org/bufferutil cache-miss
+46 http fetch GET 200 https://registry.npmjs.org/bufferutil 40ms (cache miss)
+47 silly packumentCache full:https://registry.npmjs.org/bufferutil set size:undefined disposed:false
+48 silly fetch manifest utf-8-validate@>=5.0.2
+49 silly packumentCache full:https://registry.npmjs.org/utf-8-validate cache-miss
+50 http fetch GET 200 https://registry.npmjs.org/utf-8-validate 52ms (cache miss)
+51 silly packumentCache full:https://registry.npmjs.org/utf-8-validate set size:undefined disposed:false
+52 silly fetch manifest proxy-agent@>=8.0.1
+53 silly packumentCache full:https://registry.npmjs.org/proxy-agent cache-miss
+54 http fetch GET 200 https://registry.npmjs.org/proxy-agent 37ms (cache miss)
+55 silly packumentCache full:https://registry.npmjs.org/proxy-agent set size:undefined disposed:false
+56 silly fetch manifest yauzl@^2.10.0 || ^3.4.0
+57 silly packumentCache full:https://registry.npmjs.org/yauzl cache-miss
+58 http fetch GET 200 https://registry.npmjs.org/yauzl 48ms (cache miss)
+59 silly packumentCache full:https://registry.npmjs.org/yauzl set size:undefined disposed:false
+60 silly placeDep ROOT @puppeteer/browsers@3.2.7 OK for: puppeteer-core@25.18.1 want: 3.2.7
+61 silly placeDep ROOT chromium-bidi@157.0.8090-0 OK for: puppeteer-core@25.18.1 want: 157.0.8090-0
+62 silly placeDep ROOT devtools-protocol@0.0.1717327 OK for: chromium-bidi@157.0.8090-0 want: *
+63 silly placeDep ROOT typed-query-selector@2.12.4 OK for: puppeteer-core@25.18.1 want: ^2.12.3
+64 silly placeDep ROOT webdriver-bidi-protocol@1.0.2 OK for: puppeteer-core@25.18.1 want: 1.0.2
+65 silly placeDep ROOT ws@8.23.0 OK for: puppeteer-core@25.18.1 want: ^8.22.1
+66 silly fetch manifest yargs@^18.0.0
+67 silly packumentCache full:https://registry.npmjs.org/yargs cache-miss
+68 silly fetch manifest modern-tar@^0.8.6
+69 silly packumentCache full:https://registry.npmjs.org/modern-tar cache-miss
+70 silly fetch manifest zod@^4.6.5
+71 silly packumentCache full:https://registry.npmjs.org/zod cache-miss
+72 silly fetch manifest mitt@^3.0.1
+73 silly packumentCache full:https://registry.npmjs.org/mitt cache-miss
+74 http fetch GET 200 https://registry.npmjs.org/mitt 37ms (cache miss)
+75 silly packumentCache full:https://registry.npmjs.org/mitt set size:undefined disposed:false
+76 http fetch GET 200 https://registry.npmjs.org/modern-tar 46ms (cache miss)
+77 silly packumentCache full:https://registry.npmjs.org/modern-tar set size:undefined disposed:false
+78 http fetch GET 200 https://registry.npmjs.org/yargs 66ms (cache miss)
+79 silly packumentCache full:https://registry.npmjs.org/yargs set size:undefined disposed:false
+80 http fetch GET 200 https://registry.npmjs.org/zod 135ms (cache miss)
+81 silly packumentCache full:https://registry.npmjs.org/zod set size:undefined disposed:false
+82 silly placeDep ROOT modern-tar@0.8.6 OK for: @puppeteer/browsers@3.2.7 want: ^0.8.6
+83 silly placeDep ROOT yargs@18.2.0 OK for: @puppeteer/browsers@3.2.7 want: ^18.0.0
+84 silly fetch manifest y18n@^5.0.5
+85 silly packumentCache full:https://registry.npmjs.org/y18n cache-miss
+86 silly fetch manifest cliui@^9.0.1
+87 silly packumentCache full:https://registry.npmjs.org/cliui cache-miss
+88 silly fetch manifest escalade@^3.1.1
+89 silly packumentCache full:https://registry.npmjs.org/escalade cache-miss
+90 silly fetch manifest string-width@^8.2.1
+91 silly packumentCache full:https://registry.npmjs.org/string-width cache-miss
+92 silly fetch manifest yargs-parser@^22.0.0
+93 silly packumentCache full:https://registry.npmjs.org/yargs-parser cache-miss
+94 silly fetch manifest get-caller-file@^2.0.5
+95 silly packumentCache full:https://registry.npmjs.org/get-caller-file cache-miss
+96 http fetch GET 200 https://registry.npmjs.org/escalade 44ms (cache miss)
+97 silly packumentCache full:https://registry.npmjs.org/escalade set size:undefined disposed:false
+98 http fetch GET 200 https://registry.npmjs.org/y18n 44ms (cache miss)
+99 silly packumentCache full:https://registry.npmjs.org/y18n set size:undefined disposed:false
+100 http fetch GET 200 https://registry.npmjs.org/get-caller-file 45ms (cache miss)
+101 silly packumentCache full:https://registry.npmjs.org/get-caller-file set size:undefined disposed:false
+102 http fetch GET 200 https://registry.npmjs.org/string-width 47ms (cache miss)
+103 silly packumentCache full:https://registry.npmjs.org/string-width set size:undefined disposed:false
+104 http fetch GET 200 https://registry.npmjs.org/cliui 48ms (cache miss)
+105 silly packumentCache full:https://registry.npmjs.org/cliui set size:undefined disposed:false
+106 http fetch GET 200 https://registry.npmjs.org/yargs-parser 50ms (cache miss)
+107 silly packumentCache full:https://registry.npmjs.org/yargs-parser set size:undefined disposed:false
+108 silly placeDep ROOT mitt@3.0.1 OK for: chromium-bidi@157.0.8090-0 want: ^3.0.1
+109 silly placeDep ROOT zod@4.6.7 OK for: chromium-bidi@157.0.8090-0 want: ^4.6.5
+110 silly placeDep ROOT cliui@9.0.1 OK for: yargs@18.2.0 want: ^9.0.1
+111 silly placeDep ROOT escalade@3.2.0 OK for: yargs@18.2.0 want: ^3.1.1
+112 silly placeDep ROOT get-caller-file@2.0.5 OK for: yargs@18.2.0 want: ^2.0.5
+113 silly placeDep ROOT string-width@8.3.0 OK for: yargs@18.2.0 want: ^8.2.1
+114 silly placeDep ROOT y18n@5.0.8 OK for: yargs@18.2.0 want: ^5.0.5
+115 silly placeDep ROOT yargs-parser@22.0.0 OK for: yargs@18.2.0 want: ^22.0.0
+116 silly fetch manifest wrap-ansi@^9.0.0
+117 silly packumentCache full:https://registry.npmjs.org/wrap-ansi cache-miss
+118 silly fetch manifest strip-ansi@^7.1.0
+119 silly packumentCache full:https://registry.npmjs.org/strip-ansi cache-miss
+120 silly fetch manifest string-width@^7.2.0
+121 silly packumentCache full:https://registry.npmjs.org/string-width cache-miss
+122 silly fetch manifest strip-ansi@^7.1.2
+123 silly packumentCache full:https://registry.npmjs.org/strip-ansi cache-miss
+124 silly fetch manifest get-east-asian-width@^1.5.0
+125 silly packumentCache full:https://registry.npmjs.org/get-east-asian-width cache-miss
+126 http cache https://registry.npmjs.org/string-width 3ms (cache hit)
+127 silly packumentCache full:https://registry.npmjs.org/string-width set size:76917 disposed:false
+128 http fetch GET 200 https://registry.npmjs.org/get-east-asian-width 37ms (cache miss)
+129 silly packumentCache full:https://registry.npmjs.org/get-east-asian-width set size:undefined disposed:false
+130 http fetch GET 200 https://registry.npmjs.org/wrap-ansi 40ms (cache miss)
+131 silly packumentCache full:https://registry.npmjs.org/wrap-ansi set size:undefined disposed:false
+132 http fetch GET 200 https://registry.npmjs.org/strip-ansi 43ms (cache miss)
+133 silly packumentCache full:https://registry.npmjs.org/strip-ansi set size:undefined disposed:false
+134 http fetch GET 200 https://registry.npmjs.org/strip-ansi 44ms (cache miss)
+135 silly packumentCache full:https://registry.npmjs.org/strip-ansi set size:undefined disposed:false
+136 silly placeDep node_modules/cliui string-width@7.2.0 OK for: cliui@9.0.1 want: ^7.2.0
+137 silly placeDep ROOT strip-ansi@7.2.0 OK for: cliui@9.0.1 want: ^7.1.0
+138 silly placeDep ROOT wrap-ansi@9.0.2 OK for: cliui@9.0.1 want: ^9.0.0
+139 silly fetch manifest emoji-regex@^10.3.0
+140 silly packumentCache full:https://registry.npmjs.org/emoji-regex cache-miss
+141 silly fetch manifest get-east-asian-width@^1.0.0
+142 silly packumentCache full:https://registry.npmjs.org/get-east-asian-width cache-miss
+143 silly fetch manifest ansi-regex@^6.2.2
+144 silly packumentCache full:https://registry.npmjs.org/ansi-regex cache-miss
+145 silly fetch manifest ansi-styles@^6.2.1
+146 silly packumentCache full:https://registry.npmjs.org/ansi-styles cache-miss
+147 silly fetch manifest string-width@^7.0.0
+148 silly packumentCache full:https://registry.npmjs.org/string-width cache-hit
+149 http cache https://registry.npmjs.org/get-east-asian-width 6ms (cache hit)
+150 silly packumentCache full:https://registry.npmjs.org/get-east-asian-width set size:22908 disposed:false
+151 http fetch GET 200 https://registry.npmjs.org/ansi-styles 38ms (cache miss)
+152 silly packumentCache full:https://registry.npmjs.org/ansi-styles set size:undefined disposed:false
+153 http fetch GET 200 https://registry.npmjs.org/ansi-regex 45ms (cache miss)
+154 silly packumentCache full:https://registry.npmjs.org/ansi-regex set size:undefined disposed:false
+155 http fetch GET 200 https://registry.npmjs.org/emoji-regex 47ms (cache miss)
+156 silly packumentCache full:https://registry.npmjs.org/emoji-regex set size:undefined disposed:false
+157 silly placeDep ROOT get-east-asian-width@1.7.0 OK for: string-width@8.3.0 want: ^1.5.0
+158 silly placeDep ROOT ansi-regex@6.6.0 OK for: strip-ansi@7.2.0 want: ^6.2.2
+159 silly placeDep ROOT ansi-styles@6.2.3 OK for: wrap-ansi@9.0.2 want: ^6.2.1
+160 silly placeDep node_modules/wrap-ansi string-width@7.2.0 OK for: wrap-ansi@9.0.2 want: ^7.0.0
+161 silly placeDep ROOT emoji-regex@10.6.0 OK for: string-width@7.2.0 want: ^10.3.0
+162 silly reify moves {}
+163 silly audit bulk request {
+163 silly audit   '@emnapi/core': [ '2.0.0-beta.2' ],
+163 silly audit   '@emnapi/runtime': [ '2.0.0-beta.2' ],
+163 silly audit   '@emnapi/wasi-threads': [ '2.2.0' ],
+163 silly audit   '@fontsource/nunito': [ '5.3.0' ],
+163 silly audit   '@fontsource/press-start-2p': [ '5.3.0' ],
+163 silly audit   '@napi-rs/wasm-runtime': [ '1.2.6' ],
+163 silly audit   '@oxc-project/types': [ '0.156.0' ],
+163 silly audit   '@rolldown/binding-android-arm-eabi': [ '1.2.19' ],
+163 silly audit   '@rolldown/binding-android-arm64': [ '1.2.19' ],
+163 silly audit   '@rolldown/binding-darwin-arm64': [ '1.2.19' ],
+163 silly audit   '@rolldown/binding-darwin-x64': [ '1.2.19' ],
+163 silly audit   '@rolldown/binding-freebsd-x64': [ '1.2.19' ],
+163 silly audit   '@rolldown/binding-linux-arm-gnueabihf': [ '1.2.19' ],
+163 silly audit   '@rolldown/binding-linux-arm64-gnu': [ '1.2.19' ],
+163 silly audit   '@rolldown/binding-linux-arm64-musl': [ '1.2.19' ],
+163 silly audit   '@rolldown/binding-linux-ppc64-gnu': [ '1.2.19' ],
+163 silly audit   '@rolldown/binding-linux-s390x-gnu': [ '1.2.19' ],
+163 silly audit   '@rolldown/binding-linux-x64-gnu': [ '1.2.19' ],
+163 silly audit   '@rolldown/binding-linux-x64-musl': [ '1.2.19' ],
+163 silly audit   '@rolldown/binding-openharmony-arm64': [ '1.2.19' ],
+163 silly audit   '@rolldown/binding-wasm32-wasi': [ '1.2.19' ],
+163 silly audit   '@rolldown/binding-win32-arm64-msvc': [ '1.2.19' ],
+163 silly audit   '@rolldown/binding-win32-x64-msvc': [ '1.2.19' ],
+163 silly audit   '@rolldown/pluginutils': [ '1.1.1' ],
+163 silly audit   '@tybys/wasm-util': [ '0.10.5' ],
+163 silly audit   '@types/react': [ '19.3.0' ],
+163 silly audit   '@types/react-dom': [ '19.3.0' ],
+163 silly audit   '@typescript/typescript-aix-ppc64': [ '7.0.2' ],
+163 silly audit   '@typescript/typescript-darwin-arm64': [ '7.0.2' ],
+163 silly audit   '@typescript/typescript-darwin-x64': [ '7.0.2' ],
+163 silly audit   '@typescript/typescript-freebsd-arm64': [ '7.0.2' ],
+163 silly audit   '@typescript/typescript-freebsd-x64': [ '7.0.2' ],
+163 silly audit   '@typescript/typescript-linux-arm': [ '7.0.2' ],
+163 silly audit   '@typescript/typescript-linux-arm64': [ '7.0.2' ],
+163 silly audit   '@typescript/typescript-linux-loong64': [ '7.0.2' ],
+163 silly audit   '@typescript/typescript-linux-mips64el': [ '7.0.2' ],
+163 silly audit   '@typescript/typescript-linux-ppc64': [ '7.0.2' ],
+163 silly audit   '@typescript/typescript-linux-riscv64': [ '7.0.2' ],
+163 silly audit   '@typescript/typescript-linux-s390x': [ '7.0.2' ],
+163 silly audit   '@typescript/typescript-linux-x64': [ '7.0.2' ],
+163 silly audit   '@typescript/typescript-netbsd-arm64': [ '7.0.2' ],
+163 silly audit   '@typescript/typescript-netbsd-x64': [ '7.0.2' ],
+163 silly audit   '@typescript/typescript-openbsd-arm64': [ '7.0.2' ],
+163 silly audit   '@typescript/typescript-openbsd-x64': [ '7.0.2' ],
+163 silly audit   '@typescript/typescript-sunos-x64': [ '7.0.2' ],
+163 silly audit   '@typescript/typescript-win32-arm64': [ '7.0.2' ],
+163 silly audit   '@typescript/typescript-win32-x64': [ '7.0.2' ],
+163 silly audit   '@vitejs/plugin-react': [ '6.3.0' ],
+163 silly audit   csstype: [ '3.2.4' ],
+163 silly audit   'detect-libc': [ '2.1.2' ],
+163 silly audit   fdir: [ '6.5.0' ],
+163 silly audit   fsevents: [ '2.3.3' ],
+163 silly audit   lightningcss: [ '1.33.0' ],
+163 silly audit   'lightningcss-android-arm64': [ '1.33.0' ],
+163 silly audit   'lightningcss-darwin-arm64': [ '1.33.0' ],
+163 silly audit   'lightningcss-darwin-x64': [ '1.33.0' ],
+163 silly audit   'lightningcss-freebsd-x64': [ '1.33.0' ],
+163 silly audit   'lightningcss-linux-arm-gnueabihf': [ '1.33.0' ],
+163 silly audit   'lightningcss-linux-arm64-gnu': [ '1.33.0' ],
+163 silly audit   'lightningcss-linux-arm64-musl': [ '1.33.0' ],
+163 silly audit   'lightningcss-linux-x64-gnu': [ '1.33.0' ],
+163 silly audit   'lightningcss-linux-x64-musl': [ '1.33.0' ],
+163 silly audit   'lightningcss-win32-arm64-msvc': [ '1.33.0' ],
+163 silly audit   'lightningcss-win32-x64-msvc': [ '1.33.0' ],
+163 silly audit   nanoid: [ '3.3.20' ],
+163 silly audit   picocolors: [ '1.1.1' ],
+163 silly audit   picomatch: [ '4.0.7' ],
+163 silly audit   postcss: [ '8.5.33' ],
+163 silly audit   react: [ '19.3.1' ],
+163 silly audit   'react-dom': [ '19.3.1' ],
+163 silly audit   rolldown: [ '1.2.19' ],
+163 silly audit   scheduler: [ '0.28.0' ],
+163 silly audit   'source-map-js': [ '1.2.4' ],
+163 silly audit   tinyglobby: [ '0.2.17' ],
+163 silly audit   tslib: [ '2.9.1' ],
+163 silly audit   typescript: [ '7.0.2' ],
+163 silly audit   vite: [ '8.3.8' ],
+163 silly audit   'puppeteer-core': [ '25.18.1' ],
+163 silly audit   '@puppeteer/browsers': [ '3.2.7' ],
+163 silly audit   'chromium-bidi': [ '157.0.8090-0' ],
+163 silly audit   'devtools-protocol': [ '0.0.1717327' ],
+163 silly audit   'typed-query-selector': [ '2.12.4' ],
+163 silly audit   'webdriver-bidi-protocol': [ '1.0.2' ],
+163 silly audit   ws: [ '8.23.0' ],
+163 silly audit   'modern-tar': [ '0.8.6' ],
+163 silly audit   yargs: [ '18.2.0' ],
+163 silly audit   mitt: [ '3.0.1' ],
+163 silly audit   zod: [ '4.6.7' ],
+163 silly audit   cliui: [ '9.0.1' ],
+163 silly audit   escalade: [ '3.2.0' ],
+163 silly audit   'get-caller-file': [ '2.0.5' ],
+163 silly audit   'string-width': [ '8.3.0', '7.2.0' ],
+163 silly audit   y18n: [ '5.0.8' ],
+163 silly audit   'yargs-parser': [ '22.0.0' ],
+163 silly audit   'strip-ansi': [ '7.2.0' ],
+163 silly audit   'wrap-ansi': [ '9.0.2' ],
+163 silly audit   'get-east-asian-width': [ '1.7.0' ],
+163 silly audit   'ansi-regex': [ '6.6.0' ],
+163 silly audit   'ansi-styles': [ '6.2.3' ],
+163 silly audit   'emoji-regex': [ '10.6.0' ]
+163 silly audit }
+164 http cache ansi-regex@https://registry.npmjs.org/ansi-regex/-/ansi-regex-6.6.0.tgz 0ms (cache hit)
+165 http cache ansi-styles@https://registry.npmjs.org/ansi-styles/-/ansi-styles-6.2.3.tgz 0ms (cache hit)
+166 http cache get-east-asian-width@https://registry.npmjs.org/get-east-asian-width/-/get-east-asian-width-1.7.0.tgz 0ms (cache hit)
+167 http cache wrap-ansi@https://registry.npmjs.org/wrap-ansi/-/wrap-ansi-9.0.2.tgz 0ms (cache hit)
+168 http cache strip-ansi@https://registry.npmjs.org/strip-ansi/-/strip-ansi-7.2.0.tgz 0ms (cache hit)
+169 http cache emoji-regex@https://registry.npmjs.org/emoji-regex/-/emoji-regex-10.6.0.tgz 0ms (cache hit)
+170 http cache yargs-parser@https://registry.npmjs.org/yargs-parser/-/yargs-parser-22.0.0.tgz 0ms (cache hit)
+171 http cache y18n@https://registry.npmjs.org/y18n/-/y18n-5.0.8.tgz 0ms (cache hit)
+172 http cache get-caller-file@https://registry.npmjs.org/get-caller-file/-/get-caller-file-2.0.5.tgz 0ms (cache hit)
+173 http cache escalade@https://registry.npmjs.org/escalade/-/escalade-3.2.0.tgz 0ms (cache hit)
+174 http cache string-width@https://registry.npmjs.org/string-width/-/string-width-8.3.0.tgz 0ms (cache hit)
+175 http cache cliui@https://registry.npmjs.org/cliui/-/cliui-9.0.1.tgz 0ms (cache hit)
+176 http cache zod@https://registry.npmjs.org/zod/-/zod-4.6.7.tgz 0ms (cache hit)
+177 http cache mitt@https://registry.npmjs.org/mitt/-/mitt-3.0.1.tgz 0ms (cache hit)
+178 http cache yargs@https://registry.npmjs.org/yargs/-/yargs-18.2.0.tgz 0ms (cache hit)
+179 http cache modern-tar@https://registry.npmjs.org/modern-tar/-/modern-tar-0.8.6.tgz 0ms (cache hit)
+180 http cache ws@https://registry.npmjs.org/ws/-/ws-8.23.0.tgz 0ms (cache hit)
+181 http cache webdriver-bidi-protocol@https://registry.npmjs.org/webdriver-bidi-protocol/-/webdriver-bidi-protocol-1.0.2.tgz 0ms (cache hit)
+182 http cache typed-query-selector@https://registry.npmjs.org/typed-query-selector/-/typed-query-selector-2.12.4.tgz 0ms (cache hit)
+183 http cache devtools-protocol@https://registry.npmjs.org/devtools-protocol/-/devtools-protocol-0.0.1717327.tgz 0ms (cache hit)
+184 http cache chromium-bidi@https://registry.npmjs.org/chromium-bidi/-/chromium-bidi-157.0.8090-0.tgz 0ms (cache hit)
+185 http cache @puppeteer/browsers@https://registry.npmjs.org/@puppeteer/browsers/-/browsers-3.2.7.tgz 0ms (cache hit)
+186 http cache puppeteer-core@https://registry.npmjs.org/puppeteer-core/-/puppeteer-core-25.18.1.tgz 0ms (cache hit)
+187 http cache string-width@https://registry.npmjs.org/string-width/-/string-width-7.2.0.tgz 0ms (cache hit)
+188 silly tarball no local data for ansi-regex@https://registry.npmjs.org/ansi-regex/-/ansi-regex-6.6.0.tgz. Extracting by manifest.
+189 http cache string-width@https://registry.npmjs.org/string-width/-/string-width-7.2.0.tgz 0ms (cache hit)
+190 silly tarball no local data for ansi-styles@https://registry.npmjs.org/ansi-styles/-/ansi-styles-6.2.3.tgz. Extracting by manifest.
+191 silly tarball no local data for get-east-asian-width@https://registry.npmjs.org/get-east-asian-width/-/get-east-asian-width-1.7.0.tgz. Extracting by manifest.
+192 silly tarball no local data for wrap-ansi@https://registry.npmjs.org/wrap-ansi/-/wrap-ansi-9.0.2.tgz. Extracting by manifest.
+193 silly tarball no local data for strip-ansi@https://registry.npmjs.org/strip-ansi/-/strip-ansi-7.2.0.tgz. Extracting by manifest.
+194 silly tarball no local data for emoji-regex@https://registry.npmjs.org/emoji-regex/-/emoji-regex-10.6.0.tgz. Extracting by manifest.
+195 silly tarball no local data for yargs-parser@https://registry.npmjs.org/yargs-parser/-/yargs-parser-22.0.0.tgz. Extracting by manifest.
+196 silly tarball no local data for y18n@https://registry.npmjs.org/y18n/-/y18n-5.0.8.tgz. Extracting by manifest.
+197 silly tarball no local data for get-caller-file@https://registry.npmjs.org/get-caller-file/-/get-caller-file-2.0.5.tgz. Extracting by manifest.
+198 silly tarball no local data for escalade@https://registry.npmjs.org/escalade/-/escalade-3.2.0.tgz. Extracting by manifest.
+199 silly tarball no local data for string-width@https://registry.npmjs.org/string-width/-/string-width-8.3.0.tgz. Extracting by manifest.
+200 silly tarball no local data for cliui@https://registry.npmjs.org/cliui/-/cliui-9.0.1.tgz. Extracting by manifest.
+201 silly tarball no local data for zod@https://registry.npmjs.org/zod/-/zod-4.6.7.tgz. Extracting by manifest.
+202 silly tarball no local data for mitt@https://registry.npmjs.org/mitt/-/mitt-3.0.1.tgz. Extracting by manifest.
+203 silly tarball no local data for yargs@https://registry.npmjs.org/yargs/-/yargs-18.2.0.tgz. Extracting by manifest.
+204 silly tarball no local data for modern-tar@https://registry.npmjs.org/modern-tar/-/modern-tar-0.8.6.tgz. Extracting by manifest.
+205 silly tarball no local data for ws@https://registry.npmjs.org/ws/-/ws-8.23.0.tgz. Extracting by manifest.
+206 silly tarball no local data for webdriver-bidi-protocol@https://registry.npmjs.org/webdriver-bidi-protocol/-/webdriver-bidi-protocol-1.0.2.tgz. Extracting by manifest.
+207 silly tarball no local data for typed-query-selector@https://registry.npmjs.org/typed-query-selector/-/typed-query-selector-2.12.4.tgz. Extracting by manifest.
+208 silly tarball no local data for devtools-protocol@https://registry.npmjs.org/devtools-protocol/-/devtools-protocol-0.0.1717327.tgz. Extracting by manifest.
+209 silly tarball no local data for chromium-bidi@https://registry.npmjs.org/chromium-bidi/-/chromium-bidi-157.0.8090-0.tgz. Extracting by manifest.
+210 silly tarball no local data for @puppeteer/browsers@https://registry.npmjs.org/@puppeteer/browsers/-/browsers-3.2.7.tgz. Extracting by manifest.
+211 silly tarball no local data for puppeteer-core@https://registry.npmjs.org/puppeteer-core/-/puppeteer-core-25.18.1.tgz. Extracting by manifest.
+212 silly tarball no local data for string-width@https://registry.npmjs.org/string-width/-/string-width-7.2.0.tgz. Extracting by manifest.
+213 silly tarball no local data for string-width@https://registry.npmjs.org/string-width/-/string-width-7.2.0.tgz. Extracting by manifest.
+214 http fetch GET 200 https://registry.npmjs.org/ansi-regex/-/ansi-regex-6.6.0.tgz 57ms (cache miss)
+215 http fetch GET 200 https://registry.npmjs.org/ansi-styles/-/ansi-styles-6.2.3.tgz 58ms (cache miss)
+216 http fetch GET 200 https://registry.npmjs.org/wrap-ansi/-/wrap-ansi-9.0.2.tgz 59ms (cache miss)
+217 http fetch GET 200 https://registry.npmjs.org/strip-ansi/-/strip-ansi-7.2.0.tgz 60ms (cache miss)
+218 http fetch GET 200 https://registry.npmjs.org/get-east-asian-width/-/get-east-asian-width-1.7.0.tgz 62ms (cache miss)
+219 http fetch GET 200 https://registry.npmjs.org/typed-query-selector/-/typed-query-selector-2.12.4.tgz 94ms (cache miss)
+220 http fetch GET 200 https://registry.npmjs.org/escalade/-/escalade-3.2.0.tgz 100ms (cache miss)
+221 http fetch GET 200 https://registry.npmjs.org/emoji-regex/-/emoji-regex-10.6.0.tgz 101ms (cache miss)
+222 http fetch GET 200 https://registry.npmjs.org/modern-tar/-/modern-tar-0.8.6.tgz 100ms (cache miss)
+223 http fetch GET 200 https://registry.npmjs.org/string-width/-/string-width-8.3.0.tgz 115ms (cache miss)
+224 http fetch GET 200 https://registry.npmjs.org/get-caller-file/-/get-caller-file-2.0.5.tgz 122ms (cache miss)
+225 http fetch GET 200 https://registry.npmjs.org/ws/-/ws-8.23.0.tgz 123ms (cache miss)
+226 http fetch GET 200 https://registry.npmjs.org/mitt/-/mitt-3.0.1.tgz 125ms (cache miss)
+227 http fetch GET 200 https://registry.npmjs.org/y18n/-/y18n-5.0.8.tgz 132ms (cache miss)
+228 http fetch GET 200 https://registry.npmjs.org/webdriver-bidi-protocol/-/webdriver-bidi-protocol-1.0.2.tgz 131ms (cache miss)
+229 http fetch GET 200 https://registry.npmjs.org/cliui/-/cliui-9.0.1.tgz 133ms (cache miss)
+230 http fetch GET 200 https://registry.npmjs.org/yargs-parser/-/yargs-parser-22.0.0.tgz 136ms (cache miss)
+231 http fetch GET 200 https://registry.npmjs.org/yargs/-/yargs-18.2.0.tgz 147ms (cache miss)
+232 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 221ms
+233 silly audit report {}
+234 http fetch GET 200 https://registry.npmjs.org/zod/-/zod-4.6.7.tgz 334ms (cache miss)
+235 http fetch GET 200 https://registry.npmjs.org/chromium-bidi/-/chromium-bidi-157.0.8090-0.tgz 356ms (cache miss)
+236 http fetch GET 200 https://registry.npmjs.org/@puppeteer/browsers/-/browsers-3.2.7.tgz 380ms (cache miss)
+237 http fetch GET 200 https://registry.npmjs.org/string-width/-/string-width-7.2.0.tgz 434ms (cache miss)
+238 http fetch GET 200 https://registry.npmjs.org/string-width/-/string-width-7.2.0.tgz 461ms (cache miss)
+239 http fetch GET 200 https://registry.npmjs.org/devtools-protocol/-/devtools-protocol-0.0.1717327.tgz 632ms (cache miss)
+240 http fetch GET 200 https://registry.npmjs.org/puppeteer-core/-/puppeteer-core-25.18.1.tgz 1004ms (cache miss)
+241 silly ADD node_modules/emoji-regex
+242 silly ADD node_modules/ansi-styles
+243 silly ADD node_modules/ansi-regex
+244 silly ADD node_modules/get-east-asian-width
+245 silly ADD node_modules/wrap-ansi
+246 silly ADD node_modules/wrap-ansi/node_modules/string-width
+247 silly ADD node_modules/strip-ansi
+248 silly ADD node_modules/yargs-parser
+249 silly ADD node_modules/y18n
+250 silly ADD node_modules/string-width
+251 silly ADD node_modules/get-caller-file
+252 silly ADD node_modules/escalade
+253 silly ADD node_modules/cliui
+254 silly ADD node_modules/cliui/node_modules/string-width
+255 silly ADD node_modules/zod
+256 silly ADD node_modules/mitt
+257 silly ADD node_modules/yargs
+258 silly ADD node_modules/modern-tar
+259 silly ADD node_modules/ws
+260 silly ADD node_modules/webdriver-bidi-protocol
+261 silly ADD node_modules/typed-query-selector
+262 silly ADD node_modules/devtools-protocol
+263 silly ADD node_modules/chromium-bidi
+264 silly ADD node_modules/@puppeteer/browsers
+265 silly ADD node_modules/puppeteer-core
+266 verbose cwd /home/sasebro/Программирование/kinderGarden
+267 verbose os Linux 7.0.11-76070011-generic
+268 verbose node v24.19.0
+269 verbose npm  v11.17.0
+270 verbose exit 0
+271 info ok
